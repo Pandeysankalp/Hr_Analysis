@@ -90,4 +90,4 @@ Jupyter Notebook
 Sankalp Pandey
 📧 Email: sankalppandey597@gmail.com
 
-🔗 LinkedIn: (Add your link here)
+🔗 LinkedIn: www.linkedin.com/in/sankalp-pandey-788b34289
